@@ -184,11 +184,11 @@ section{position:relative}
 .pillar h3{font-family:var(--font-display);font-weight:800;font-size:1.22rem;line-height:1.2;letter-spacing:-.015em;color:#fff;margin-bottom:8px}
 .pillar p{color:var(--muted);font-size:.95rem}
 
-/* ===== Condição especial: R$ 9,90 no primeiro mês ===== */
+/* ===== Investimento (bloco de preço) ===== */
 .offer-sec{padding:clamp(16px,3vw,32px) 0 clamp(56px,7vw,90px)}
 .offer{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;border-radius:22px;padding:clamp(26px,4vw,52px);background:radial-gradient(120% 140% at 0% 0%,var(--red) 0%,var(--red-deep) 45%,#3B040B 100%);box-shadow:0 30px 80px rgba(183,4,18,.35)}
 .offer>*{position:relative;z-index:1}
-.offer .ring-bg,.promo-box .ring-bg{position:absolute;z-index:0;color:rgba(255,255,255,.08);pointer-events:none}
+.offer .ring-bg{position:absolute;z-index:0;color:rgba(255,255,255,.08);pointer-events:none}
 .offer .ring-bg{left:-90px;bottom:-110px;width:360px;height:360px}
 .offer-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
 .offer-badge .i{width:16px;height:16px}
@@ -207,19 +207,12 @@ section{position:relative}
 .price-box .after{margin-top:10px;font-size:.95rem;color:rgba(255,255,255,.82)}
 .price-box .after b{color:#fff;white-space:nowrap}
 
-/* ===== Pop-up da condição especial ===== */
+
+/* ===== Fundo escuro das janelas (usado pela escolha médico/residente) ===== */
 .promo{position:fixed;inset:0;z-index:130;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 .promo[hidden]{display:none}
-.promo-box{position:relative;overflow:hidden;width:min(460px,100%);border-radius:20px;padding:clamp(28px,5vw,40px) clamp(22px,4.5vw,34px) clamp(22px,4vw,30px);text-align:center;background:radial-gradient(120% 120% at 0% 0%,var(--red) 0%,var(--red-deep) 50%,#3B040B 100%);box-shadow:0 30px 90px rgba(0,0,0,.7);animation:pop .4s var(--ease)}
-.promo-box>*{position:relative;z-index:1}
-.promo-box:focus{outline:none}
-.promo-box .ring-bg{right:-50px;bottom:-60px;width:220px;height:220px}
-.promo-box .m-close{position:absolute;z-index:3;background:rgba(0,0,0,.3)}
 .promo h3{font-family:var(--font-display);font-weight:900;font-size:clamp(1.6rem,5vw,2.1rem);line-height:1.1;letter-spacing:-.02em;color:#fff;margin:16px 0 10px}
-.promo h3 span{white-space:nowrap;background:#fff;color:var(--red-deep);padding:0 .18em;border-radius:6px}
 .promo p{color:rgba(255,255,255,.9);font-size:.98rem}
-.promo .btn{width:100%;margin-top:22px;white-space:normal}
-.promo-more{display:inline-block;margin-top:14px;font-weight:600;font-size:.92rem;color:#fff;text-decoration:underline;text-underline-offset:3px}
 
 /* ===== Escolha da inscrição: médico ou residente (cada um vai para o seu produto no site) ===== */
 .choose-box{position:relative;width:min(640px,100%);max-height:calc(100svh - 32px);overflow-y:auto;border-radius:20px;padding:clamp(28px,5vw,40px) clamp(18px,4vw,34px) clamp(22px,4vw,30px);text-align:center;background:linear-gradient(180deg,#1C1A20,#141217);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 90px rgba(0,0,0,.7);animation:pop .4s var(--ease)}
@@ -930,25 +923,25 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
   </div>
 </section>
 
-<!-- ===== Condição especial: R$ 9,90 no primeiro mês ===== -->
+<!-- ===== Investimento (valor normal; a condição de R$ 9,90 terminou em 30/11/2026) ===== -->
 <section class="offer-sec" id="oferta">
   <div class="wrap">
     <div class="offer rv">
       <svg class="ring-bg"><use href="#glyph"/></svg>
       <div>
-        <span class="offer-badge"><svg class="i"><use href="#i-award"/></svg>Condição especial de lançamento</span>
-        <h2>Comece o Atualiza Talks pagando R$&nbsp;9,90 no primeiro mês</h2>
-        <p>Uma condição especial para você conhecer o curso na prática: no primeiro mês você paga só R$&nbsp;9,90 e já recebe os artigos comentados, os áudios, os flashcards e o encontro ao vivo do mês. Depois, a mensalidade é de R$&nbsp;299,90, ou R$&nbsp;199,90 para residentes.</p>
+        <span class="offer-badge"><svg class="i"><use href="#i-award"/></svg>Inscrições abertas</span>
+        <h2>Um ano inteiro de atualização em Medicina de Emergência</h2>
+        <p>Artigos comentados toda semana, com áudio e flashcards, e um encontro ao vivo por mês, de janeiro a dezembro de 2027. A mensalidade é de R$&nbsp;299,90, ou R$&nbsp;199,90 para residentes.</p>
         <div class="ctas">
-          <a href="#inscricao" class="btn btn-white" data-comprar>Quero garantir por R$&nbsp;9,90<svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="#inscricao" class="btn btn-white" data-comprar>Quero me inscrever<svg class="i"><use href="#i-arrow"/></svg></a>
           <a href="#incluido" class="btn btn-ghost"><svg class="i"><use href="#i-info"/></svg>O que está incluído</a>
         </div>
       </div>
       <div class="price-box">
-        <small>Condição especial</small>
-        <div class="offer-price" aria-label="R$&nbsp;9,90"><span class="cur">R$</span><span class="int">9</span><span class="dec">,90</span></div>
-        <span class="per">no primeiro mês</span>
-        <p class="after">Depois, <b>R$&nbsp;299,90/mês</b> · residentes: <b>R$&nbsp;199,90/mês</b></p>
+        <small>Mensalidade</small>
+        <div class="offer-price" aria-label="R$&nbsp;299,90"><span class="cur">R$</span><span class="int">299</span><span class="dec">,90</span></div>
+        <span class="per">por mês</span>
+        <p class="after">Residentes: <b>R$&nbsp;199,90/mês</b></p>
         <ul>
           <li><svg class="i"><use href="#i-check"/></svg>Artigo comentado toda segunda-feira</li>
           <li><svg class="i"><use href="#i-check"/></svg>Comentário em áudio e flashcards</li>
@@ -1309,7 +1302,7 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
     <div class="rv">
       <span class="eyebrow">Inscrição</span>
       <h2 class="title">Inscrições para o Atualiza Talks ME 2027</h2>
-      <p class="lead">Condição especial de lançamento: <strong>R$&nbsp;9,90 no primeiro mês</strong>. Depois, R$&nbsp;299,90/mês, ou R$&nbsp;199,90/mês para residentes. Escolha ao lado se você é médico(a) ou residente e conclua a inscrição direto no site da Emergency Talks.</p>
+      <p class="lead">Mensalidade de <strong>R$&nbsp;299,90</strong>, ou <strong>R$&nbsp;199,90</strong> para residentes. Escolha ao lado se você é médico(a) ou residente e conclua a inscrição direto no site da Emergency Talks.</p>
       <ul class="checks" style="margin-top:24px">
         <li><svg class="i"><use href="#i-check"/></svg>Para médicos com ou sem título de especialista em Medicina de Emergência</li>
         <li><svg class="i"><use href="#i-check"/></svg>Conteúdo semanal e 12 encontros ao vivo</li>
@@ -1329,9 +1322,8 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
         <li><span>Gravações</span><b>No portal</b></li>
         <li><span>Testes mensais</span><b>20 questões com gabarito</b></li>
         <li><span>Certificado</span><b>Conforme as regras do curso</b></li>
-        <li class="price"><span>Primeiro mês</span><b>R$&nbsp;9,90</b></li>
-        <li><span>A partir do 2º mês</span><b>R$&nbsp;299,90/mês</b></li>
-        <li><span>Residentes, a partir do 2º mês</span><b>R$&nbsp;199,90/mês</b></li>
+        <li class="price"><span>Mensalidade</span><b>R$&nbsp;299,90/mês</b></li>
+        <li class="price"><span>Residentes</span><b>R$&nbsp;199,90/mês</b></li>
       </ul>
       <div class="plan-cta">
         <p class="plan-q">Para concluir a inscrição, escolha:</p>
@@ -1366,8 +1358,8 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
       <div class="faq-i rv"><button class="faq-q" aria-expanded="false">Como é o teste mensal?<svg class="i"><use href="#i-plus"/></svg></button><div class="faq-a"><p>São 20 questões com gabarito sobre os artigos do mês, liberadas depois da publicação do último artigo de cada mês.</p></div></div>
       <div class="faq-i rv"><button class="faq-q" aria-expanded="false">Vou receber certificado?<svg class="i"><use href="#i-plus"/></svg></button><div class="faq-a"><p>O curso prevê a emissão de certificado, com controle de presença e notas. Os critérios e a carga horária serão divulgados na abertura das inscrições.</p></div></div>
       <div class="faq-i rv"><button class="faq-q" aria-expanded="false">Por quanto tempo terei acesso aos conteúdos?<svg class="i"><use href="#i-plus"/></svg></button><div class="faq-a"><p>As condições de acesso ao portal, aos conteúdos e às gravações serão informadas junto com a abertura das inscrições.</p></div></div>
-      <div class="faq-i rv"><button class="faq-q" aria-expanded="false">Quanto custa o curso?<svg class="i"><use href="#i-plus"/></svg></button><div class="faq-a"><p>No primeiro mês, R$&nbsp;9,90 (condição especial de lançamento). Depois, R$&nbsp;299,90 por mês, ou R$&nbsp;199,90 por mês para residentes (é preciso comprovar que você está na residência médica).</p></div></div>
-      <div class="faq-i rv"><button class="faq-q" aria-expanded="false">Como faço para me inscrever?<svg class="i"><use href="#i-plus"/></svg></button><div class="faq-a"><p>Clique em <a href="#inscricao" data-comprar>Quero me inscrever</a>, escolha se você é médico(a) ou residente e conclua a compra no site da Emergency Talks, com a condição de lançamento de R$&nbsp;9,90 no primeiro mês. Se tiver dúvidas, <a href="https://wa.me/5585998302705?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Atualiza%20Talks%20ME%202027." target="_blank" rel="noopener">fale com a nossa equipe pelo WhatsApp</a>.</p></div></div>
+      <div class="faq-i rv"><button class="faq-q" aria-expanded="false">Quanto custa o curso?<svg class="i"><use href="#i-plus"/></svg></button><div class="faq-a"><p>A mensalidade é de R$&nbsp;299,90, ou R$&nbsp;199,90 por mês para residentes (é preciso comprovar que você está na residência médica).</p></div></div>
+      <div class="faq-i rv"><button class="faq-q" aria-expanded="false">Como faço para me inscrever?<svg class="i"><use href="#i-plus"/></svg></button><div class="faq-a"><p>Clique em <a href="#inscricao" data-comprar>Quero me inscrever</a>, escolha se você é médico(a) ou residente e conclua a compra no site da Emergency Talks. Se tiver dúvidas, <a href="https://wa.me/5585998302705?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Atualiza%20Talks%20ME%202027." target="_blank" rel="noopener">fale com a nossa equipe pelo WhatsApp</a>.</p></div></div>
     </div>
   </div>
 </section>
@@ -1377,7 +1369,7 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
   <div class="collage" id="collage" aria-hidden="true"></div>
   <div class="wrap">
     <h2 class="rv">Mantenha-se atualizado em 2027 com a <span>Emergency Talks</span></h2>
-    <p class="rv">O Atualiza Talks ME começa em 16 de janeiro de 2027. Garanta agora a condição especial de lançamento: R$&nbsp;9,90 no primeiro mês.</p>
+    <p class="rv">O Atualiza Talks ME começa em 16 de janeiro de 2027. Garanta a sua vaga e comece o ano em dia com a Medicina de Emergência.</p>
     <div class="ctas rv">
       <a href="#inscricao" class="btn btn-red" data-comprar>Quero me inscrever<svg class="i"><use href="#i-arrow"/></svg></a>
       <a href="https://wa.me/5585998302705?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Atualiza%20Talks%20ME%202027." target="_blank" rel="noopener" class="btn btn-ghost"><svg class="i"><use href="#i-chat"/></svg>Falar com a equipe</a>
@@ -1472,19 +1464,6 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
   </div>
 </div>
 
-<!-- pop-up da condição especial (abre após 10 s; o valor depois do 1º mês fica só no site, para o pop-up não poluir) -->
-<div class="promo" id="promo" role="dialog" aria-modal="true" aria-labelledby="promoTitle" hidden>
-  <div class="promo-box" tabindex="-1">
-    <svg class="ring-bg"><use href="#glyph"/></svg>
-    <button class="m-close" id="promoClose" aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button>
-    <span class="offer-badge"><svg class="i"><use href="#i-award"/></svg>Condição especial</span>
-    <h3 id="promoTitle">Atualiza Talks ME por <span>R$&nbsp;9,90</span> no primeiro mês</h3>
-    <p>Comece sua atualização em Medicina de Emergência pagando só R$&nbsp;9,90 no primeiro mês: artigos comentados, áudios, flashcards e encontro ao vivo.</p>
-    <a href="#inscricao" class="btn btn-white" id="promoCta" data-comprar>Quero garantir por R$&nbsp;9,90<svg class="i"><use href="#i-arrow"/></svg></a>
-    <a href="#oferta" class="promo-more" id="promoMore">Ver os detalhes da condição</a>
-  </div>
-</div>
-
 <!-- escolha da inscrição: cada opção leva ao seu produto no site (médico 28058 · residente 28157) -->
 <div class="promo" id="comprar" role="dialog" aria-modal="true" aria-labelledby="comprarTitle" hidden>
   <div class="choose-box" tabindex="-1">
@@ -1496,15 +1475,13 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
       <a class="choose-opt" href="https://emergencytalks.com.br/?add-to-cart=28058">
         <span class="ic"><svg class="i"><use href="#i-steth"/></svg></span>
         <strong>Sou médico(a)</strong>
-        <span class="p1">R$&nbsp;9,90 no 1º mês</span>
-        <small>Depois, R$&nbsp;299,90/mês</small>
+        <span class="p1">R$&nbsp;299,90/mês</span>
         <span class="go">Continuar<svg class="i"><use href="#i-arrow"/></svg></span>
       </a>
       <a class="choose-opt" href="https://emergencytalks.com.br/?add-to-cart=28157">
         <span class="ic"><svg class="i"><use href="#i-book"/></svg></span>
         <strong>Sou residente</strong>
-        <span class="p1">R$&nbsp;9,90 no 1º mês</span>
-        <small>Depois, R$&nbsp;199,90/mês</small>
+        <span class="p1">R$&nbsp;199,90/mês</span>
         <span class="obs"><svg class="i"><use href="#i-info"/></svg>Valor exclusivo para residentes: será preciso comprovar que você está na residência médica.</span>
         <span class="go">Continuar<svg class="i"><use href="#i-arrow"/></svg></span>
       </a>
@@ -1649,23 +1626,10 @@ footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--dim);fon
   hero.addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)go(si+(dx<0?1:-1));tx=null},{passive:true});
   new IntersectionObserver(([en])=>hero.classList.toggle('paused',!en.isIntersecting),{threshold:.15}).observe(hero);
 
-  /* pop-up da condição especial: abre após 10 s, uma vez por sessão (espera o modal de tema fechar) */
-  const promo=$('#promo');let promoFocus=null;
-  function closePromo(){if(promo.hidden)return;promo.hidden=true;document.body.style.overflow='';if(promoFocus)promoFocus.focus({preventScroll:true})}
-  function openPromo(){
-    if(modal.classList.contains('open')){setTimeout(openPromo,4000);return}
-    try{if(sessionStorage.getItem('atzPromo'))return;sessionStorage.setItem('atzPromo','1')}catch(e){}
-    promoFocus=document.activeElement;promo.hidden=false;document.body.style.overflow='hidden';$('.promo-box').focus({preventScroll:true});
-  }
-  setTimeout(openPromo,10000);
-  ['#promoClose','#promoCta','#promoMore'].forEach(s=>$(s).addEventListener('click',closePromo));
-  promo.addEventListener('click',e=>{if(e.target===promo)closePromo()});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')closePromo()});
-
   /* escolha da inscrição: todo botão de compra (data-comprar) abre "médico ou residente?" */
   const comprar=$('#comprar');let comprarFocus=null;
   function openComprar(){
-    closePromo();if(modal.classList.contains('open'))closeEp();
+    if(modal.classList.contains('open'))closeEp();
     comprarFocus=document.activeElement;comprar.hidden=false;document.body.style.overflow='hidden';$('.choose-box').focus({preventScroll:true});
   }
   function closeComprar(){if(comprar.hidden)return;comprar.hidden=true;document.body.style.overflow='';if(comprarFocus)comprarFocus.focus({preventScroll:true})}
